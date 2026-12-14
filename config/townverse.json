@@ -1,0 +1,36 @@
+{
+  "channel": {
+    "name": "TownVerse Stories",
+    "handle": "@townversestories-o2v",
+    "channel_id": "UC2RRxStSA2XUS8-e1CxlXhw",
+    "primary_niche": "Roblox Brookhaven roleplay stories",
+    "format": "YouTube Shorts",
+    "target_duration_seconds": {
+      "min": 30,
+      "max": 60
+    },
+    "aspect_ratio": "9:16"
+  },
+  "content_pillars": [
+    "mystery",
+    "emotional drama",
+    "betrayal",
+    "impossible choices",
+    "earned plot twists"
+  ],
+  "production_defaults": {
+    "hook_seconds": 2,
+    "caption_style": "high-contrast, phone-readable",
+    "music": "original, licensed, or platform-approved",
+    "publishing_mode": "manual owner review required",
+    "metadata_review": true,
+    "video_review": true
+  },
+  "guardrails": [
+    "Never invent performance statistics.",
+    "Never promise virality or guaranteed growth.",
+    "Do not publish, delete, or schedule without explicit owner approval.",
+    "Use only original or properly permitted scripts, footage, music, and assets.",
+    "Do not use unrelated tags or misleading titles."
+  ]
+}
